@@ -9,9 +9,13 @@ packs; the demo CSV remains as a build example.
 - `geonames-co-2026-11c.zip` — 35,945 populated places across Colombia, labelled with their municipality and department, from **GeoNames** (CC BY 4.0).
 - `osm-address-co-2026-11.zip` — mapped street addresses across Colombia, from **OpenStreetMap**
   (ODbL 1.0).
+- `osm-streets-co-2026-11.zip` — named streets across Colombia, sampled every ~60 m, from
+  **OpenStreetMap** (ODbL 1.0). The app uses it as a street-level fallback when no door number is
+  mapped nearby.
 
 Coverage is Colombia: latitude -4.3…13.6, longitude -82.0…-66.8. The address pack contains only
-addresses actually mapped in OSM; gaps are honest and the app reports them as "no nearby address".
+addresses actually mapped in OSM; gaps are honest and the app reports the street instead of inventing
+a number.
 
 
 ## What the app expects
@@ -85,6 +89,22 @@ python tools\geo-pack\build_pack.py --csv addresses.csv --id osm-address-co --ki
 ```
 
 Only addresses actually mapped in OSM are included; gaps are reported by the app as "no nearby address".
+
+## Build a country street pack from OSM
+
+When OSM has no door number, the app can still name the street. The street extractor samples named
+`highway` ways (residential, tertiary, secondary, …) about every 60 m:
+
+```powershell
+python tools\geo-pack\build_osm_streets.py --pbf colombia-latest.osm.pbf --csv streets.csv --language es --sample-meters 60
+python tools\geo-pack\build_pack.py --csv streets.csv --id osm-streets-co --kind street `
+  --name "Colombia streets" --source "OpenStreetMap" --license "ODbL 1.0" `
+  --attribution "© OpenStreetMap contributors (ODbL 1.0)" --version 2026-11 `
+  --coverage "-4.3,-82.0,13.6,-66.8" `
+  --base-url "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs" --out packs
+```
+
+The app shows this layer as a fallback with "sin número"; a real door number always wins.
 
 ## Build the catalog
 

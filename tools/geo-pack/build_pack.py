@@ -80,7 +80,7 @@ def read_rows(path: str):
 
 
 def write_database(path: str, kind: str, rows) -> None:
-    table = "places" if kind == "place" else "addresses"
+    table = {"place": "places", "address": "addresses", "street": "streets"}[kind]
     database = sqlite3.connect(path)
     try:
         database.execute("CREATE TABLE meta(key TEXT PRIMARY KEY NOT NULL, value TEXT NOT NULL)")
@@ -109,7 +109,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--csv", required=True, help="CSV with label,language,latitude,longitude")
     parser.add_argument("--id", required=True, help="stable pack id (safe directory name)")
-    parser.add_argument("--kind", choices=["place", "address"], required=True)
+    parser.add_argument("--kind", choices=["place", "address", "street"], required=True)
     parser.add_argument("--name", required=True)
     parser.add_argument("--source", required=True)
     parser.add_argument("--license", required=True)
@@ -136,7 +136,7 @@ def main() -> None:
 
         manifest = {
             "id": args.id,
-            "kind": "PLACE" if args.kind == "place" else "ADDRESS",
+            "kind": {"place": "PLACE", "address": "ADDRESS", "street": "STREET"}[args.kind],
             "name": args.name,
             "source": args.source,
             "license": args.license,

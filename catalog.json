@@ -36,6 +36,24 @@
       "sizeBytes": 2477587,
       "sha256": "a6fae218da97943b7010938685d71f65e2288a74bf61baa6b1a0c17f8a68ba88",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-address-co-2026-11.zip"
+    },
+    {
+      "id": "osm-streets-co",
+      "kind": "STREET",
+      "name": "Colombia streets",
+      "source": "OpenStreetMap",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": -4.3,
+        "minLongitude": -82.0,
+        "maxLatitude": 13.6,
+        "maxLongitude": -66.8
+      },
+      "sizeBytes": 78171582,
+      "sha256": "0d14097d4be1d7063adc0ade30eca19ebdd9eb7c748754c340ff055826b3cac1",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-streets-co-2026-11.zip"
     }
   ]
 }
