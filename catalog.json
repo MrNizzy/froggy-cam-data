@@ -4,20 +4,20 @@
     {
       "id": "geonames-co",
       "kind": "PLACE",
-      "name": "Colombia places",
+      "name": "Colombia municipalities",
       "source": "GeoNames",
       "license": "CC BY 4.0",
       "attribution": "Place data © GeoNames (CC BY 4.0)",
-      "version": "2026-11",
+      "version": "2026-11b",
       "coverage": {
         "minLatitude": -4.3,
         "minLongitude": -82.0,
         "maxLatitude": 13.6,
         "maxLongitude": -66.8
       },
-      "sizeBytes": 1615417,
-      "sha256": "f81ffa2a1b5b94fcca189b22e6c2553c40a032a38ed44df9e6b6084f6fc3cbfd",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/geonames-co-2026-11.zip"
+      "sizeBytes": 53180,
+      "sha256": "08f3daa39841b15e53a76fe7bf52ccddac593acd89eb87000e1fafc743951205",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/geonames-co-2026-11b.zip"
     },
     {
       "id": "osm-address-co",
