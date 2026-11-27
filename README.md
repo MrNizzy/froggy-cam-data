@@ -1,0 +1,94 @@
+# Froggy Cam data repository
+
+This folder is a template for a **separate public repository** that hosts offline packs and their
+catalog. The app repository can stay private: only this data repository needs to be reachable.
+
+## What the app expects
+
+```text
+catalog.json                 # a static JSON file
+packs/<pack>.zip             # manifest.json + pack.sqlite, flat
+```
+
+The catalog lists every pack with its source, license, attribution, coverage, zip size and SHA-256.
+The app checks the zip's size and hash, then lets `GeoPackStore` validate the manifest and
+`pack.sqlite` again before installing.
+
+```json
+{
+  "catalogVersion": 1,
+  "packs": [
+    {
+      "id": "geonames-co",
+      "kind": "PLACE",
+      "name": "Colombia places",
+      "source": "GeoNames",
+      "license": "CC BY 4.0",
+      "attribution": "Place data © GeoNames (CC BY 4.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": -4.3,
+        "minLongitude": -79.0,
+        "maxLatitude": 13.0,
+        "maxLongitude": -66.8
+      },
+      "sizeBytes": 12000000,
+      "sha256": "<sha256 of the zip>",
+      "url": "https://raw.githubusercontent.com/<account>/froggy-cam-data/main/packs/geonames-co-2026-11.zip"
+    }
+  ]
+}
+```
+
+## Build a pack
+
+The CSV columns are `label,language,latitude,longitude`. The label is the final text the app shows
+(for example `Envigado, Antioquia`); `language` is its language (`es`, `en`, `und`).
+
+```powershell
+python tools\geo-pack\build_pack.py `
+  --csv example\places.csv `
+  --id demo-place --kind place `
+  --name "Demo places" --source "Demo" --license "CC0" `
+  --attribution "Demo data, not real" `
+  --version 2026-11 `
+  --coverage "3.9,-76.4,4.3,-76.0" `
+  --base-url "https://raw.githubusercontent.com/<account>/froggy-cam-data/main/packs" `
+  --out packs
+```
+
+Address packs use the same command with `--kind address`.
+
+## Build the catalog
+
+```powershell
+python tools\geo-pack\build_catalog.py `
+  --packs packs `
+  --base-url "https://raw.githubusercontent.com/<account>/froggy-cam-data/main/packs" `
+  --out catalog.json
+```
+
+Commit `catalog.json` and the zips, or attach the zips to a GitHub Release and point the base URL at
+the release assets. GitHub Pages works too; the URLs must be absolute **https**.
+
+## Connect the app
+
+The app's default catalog URL is
+`https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/catalog.json`. If your repository or
+domain differs, open **Offline data → Catalog URL → Change** in the app and paste the new URL. The
+app fetches the catalog only when the user asks for it; capture and review remain offline.
+
+## Large data
+
+GitHub Releases are convenient for a small app; they are not a CDN for heavy traffic. For big regions
+or many users, put the zips on an object store or a static server (Caddy/nginx/MinIO) and keep the
+catalog URL configurable. A private data repository needs signed URLs or a backend that holds the
+credentials; never embed a GitHub token in the APK.
+
+## Licenses and attribution
+
+- **GeoNames**: CC BY 4.0; credit GeoNames.
+- **Who's On First**: CC BY-equivalent; credit and link the license.
+- **OpenStreetMap**: ODbL; credit "© OpenStreetMap contributors"; share-alike applies to a derivative
+  database. Review the distribution with a legal advisor.
+- The demo CSV is illustrative, not real evidence.

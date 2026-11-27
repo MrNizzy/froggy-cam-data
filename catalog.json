@@ -1,0 +1,23 @@
+{
+  "catalogVersion": 1,
+  "packs": [
+    {
+      "id": "demo-place",
+      "kind": "PLACE",
+      "name": "Demo places",
+      "source": "Demo",
+      "license": "CC0",
+      "attribution": "Demo data, not real",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": 3.9,
+        "minLongitude": -76.4,
+        "maxLatitude": 4.3,
+        "maxLongitude": -76.0
+      },
+      "sizeBytes": 1106,
+      "sha256": "34134388367f4ac888654a69dc48fdda4b554f8f34af3b7bc4cd0f1e84f16e88",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/demo-place-2026-11.zip"
+    }
+  ]
+}
