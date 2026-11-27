@@ -70,6 +70,22 @@ python tools\geo-pack\build_pack.py `
 
 Address packs use the same command with `--kind address`.
 
+## Build a country address pack from OSM
+
+OSM street addresses come from a Geofabrik extract and need pyosmium:
+
+```powershell
+python -m pip install osmium
+python tools\geo-pack\build_osm_addresses.py --pbf colombia-latest.osm.pbf --csv addresses.csv --language es
+python tools\geo-pack\build_pack.py --csv addresses.csv --id osm-address-co --kind address `
+  --name "Colombia addresses" --source "OpenStreetMap" --license "ODbL 1.0" `
+  --attribution "© OpenStreetMap contributors (ODbL 1.0)" --version 2026-11 `
+  --coverage "-4.3,-82.0,13.6,-66.8" `
+  --base-url "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs" --out packs
+```
+
+Only addresses actually mapped in OSM are included; gaps are reported by the app as "no nearby address".
+
 ## Build the catalog
 
 ```powershell
