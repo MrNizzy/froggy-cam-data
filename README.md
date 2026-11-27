@@ -1,7 +1,18 @@
 # Froggy Cam data repository
 
-This folder is a template for a **separate public repository** that hosts offline packs and their
-catalog. The app repository can stay private: only this data repository needs to be reachable.
+This is the **public data repository** for Froggy Cam offline packs. The app repository can stay
+private: only this data repository needs to be reachable. It ships the Colombia place and address
+packs; the demo CSV remains as a build example.
+
+## Included packs
+
+- `geonames-co-2026-11.zip` — populated places across Colombia, from **GeoNames** (CC BY 4.0).
+- `osm-address-co-2026-11.zip` — mapped street addresses across Colombia, from **OpenStreetMap**
+  (ODbL 1.0).
+
+Coverage is Colombia: latitude -4.3…13.6, longitude -82.0…-66.8. The address pack contains only
+addresses actually mapped in OSM; gaps are honest and the app reports them as "no nearby address".
+
 
 ## What the app expects
 

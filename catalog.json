@@ -2,22 +2,40 @@
   "catalogVersion": 1,
   "packs": [
     {
-      "id": "demo-place",
+      "id": "geonames-co",
       "kind": "PLACE",
-      "name": "Demo places",
-      "source": "Demo",
-      "license": "CC0",
-      "attribution": "Demo data, not real",
+      "name": "Colombia places",
+      "source": "GeoNames",
+      "license": "CC BY 4.0",
+      "attribution": "Place data © GeoNames (CC BY 4.0)",
       "version": "2026-11",
       "coverage": {
-        "minLatitude": 3.9,
-        "minLongitude": -76.4,
-        "maxLatitude": 4.3,
-        "maxLongitude": -76.0
+        "minLatitude": -4.3,
+        "minLongitude": -82.0,
+        "maxLatitude": 13.6,
+        "maxLongitude": -66.8
       },
-      "sizeBytes": 1106,
-      "sha256": "34134388367f4ac888654a69dc48fdda4b554f8f34af3b7bc4cd0f1e84f16e88",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/demo-place-2026-11.zip"
+      "sizeBytes": 1615417,
+      "sha256": "f81ffa2a1b5b94fcca189b22e6c2553c40a032a38ed44df9e6b6084f6fc3cbfd",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/geonames-co-2026-11.zip"
+    },
+    {
+      "id": "osm-address-co",
+      "kind": "ADDRESS",
+      "name": "Colombia addresses",
+      "source": "OpenStreetMap",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": -4.3,
+        "minLongitude": -82.0,
+        "maxLatitude": 13.6,
+        "maxLongitude": -66.8
+      },
+      "sizeBytes": 2477587,
+      "sha256": "a6fae218da97943b7010938685d71f65e2288a74bf61baa6b1a0c17f8a68ba88",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-address-co-2026-11.zip"
     }
   ]
 }
