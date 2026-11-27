@@ -6,7 +6,7 @@ packs; the demo CSV remains as a build example.
 
 ## Included packs
 
-- `geonames-co-2026-11b.zip` — 1,046 municipality seats across Colombia, from **GeoNames** (CC BY 4.0).
+- `geonames-co-2026-11c.zip` — 35,945 populated places across Colombia, labelled with their municipality and department, from **GeoNames** (CC BY 4.0).
 - `osm-address-co-2026-11.zip` — mapped street addresses across Colombia, from **OpenStreetMap**
   (ODbL 1.0).
 
