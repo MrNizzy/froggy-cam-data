@@ -1,8 +1,8 @@
 # Froggy Cam data repository
 
 This is the **public data repository** for Froggy Cam offline packs. The app repository can stay
-private: only this data repository needs to be reachable. It ships the Colombia place and address
-packs; the demo CSV remains as a build example.
+private: only this data repository needs to be reachable. It ships the Colombia place, address, street
+and map packs; the demo CSV remains as a build example.
 
 ## Included packs
 
@@ -12,6 +12,9 @@ packs; the demo CSV remains as a build example.
 - `osm-streets-co-2026-11.zip` — named streets across Colombia, sampled every ~60 m, from
   **OpenStreetMap** (ODbL 1.0). The app uses it as a street-level fallback when no door number is
   mapped nearby.
+- `osm-tulua-2026-11.zip` — Tuluá basemap (z0–z14) as a PMTiles archive extracted from the Protomaps
+  OpenStreetMap build, **OpenStreetMap** (ODbL 1.0). It is the first regional basemap; the app paints
+  it offline with MapLibre.
 
 Coverage is Colombia: latitude -4.3…13.6, longitude -82.0…-66.8. The address pack contains only
 addresses actually mapped in OSM; gaps are honest and the app reports the street instead of inventing
@@ -22,7 +25,7 @@ a number.
 
 ```text
 catalog.json                 # a static JSON file
-packs/<pack>.zip             # manifest.json + pack.sqlite, flat
+packs/<pack>.zip             # manifest.json + pack.sqlite (or pack.pmtiles for a map pack), flat
 ```
 
 The catalog lists every pack with its source, license, attribution, coverage, zip size and SHA-256.
@@ -105,6 +108,25 @@ python tools\geo-pack\build_pack.py --csv streets.csv --id osm-streets-co --kind
 ```
 
 The app shows this layer as a fallback with "sin número"; a real door number always wins.
+
+## Build a map pack from Protomaps
+
+A map pack is a PMTiles archive plus the same manifest. The archive is extracted from a Protomaps
+build for the region; the CLI only downloads the needed ranges:
+
+```powershell
+go install github.com/protomaps/go-pmtiles@latest
+go-pmtiles extract https://build.protomaps.com/20261127.pmtiles tulua.pmtiles `
+  --bbox=-76.25,4.05,-76.15,4.15 --maxzoom=14
+python tools\geo-pack\build_map_pack.py `
+  --pmtiles tulua.pmtiles --id osm-tulua --name "Tuluá basemap" `
+  --source "OpenStreetMap (Protomaps)" --license "ODbL 1.0" `
+  --attribution "© OpenStreetMap contributors (ODbL 1.0)" --version 2026-11 `
+  --coverage "4.05,-76.25,4.15,-76.15" `
+  --base-url "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs" --out packs
+```
+
+The app's map style uses the Protomaps v4 layer schema; the pack stays outside the evidence tree.
 
 ## Build the catalog
 

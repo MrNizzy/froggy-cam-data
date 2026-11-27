@@ -54,6 +54,24 @@
       "sizeBytes": 78171582,
       "sha256": "0d14097d4be1d7063adc0ade30eca19ebdd9eb7c748754c340ff055826b3cac1",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-streets-co-2026-11.zip"
+    },
+    {
+      "id": "osm-tulua",
+      "kind": "MAP",
+      "name": "Tuluá basemap",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": 4.05,
+        "minLongitude": -76.25,
+        "maxLatitude": 4.15,
+        "maxLongitude": -76.15
+      },
+      "sizeBytes": 831790,
+      "sha256": "fe47d96a5c3d67f0fc27ad37c1d73015f5ab7a7ecb7185851ecb4e28207577fd",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-tulua-2026-11.zip"
     }
   ]
 }
