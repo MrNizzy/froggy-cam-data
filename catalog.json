@@ -38,6 +38,96 @@
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-address-co-2026-11.zip"
     },
     {
+      "id": "osm-amazonia",
+      "kind": "MAP",
+      "name": "Colombia Amazonía",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": -4.3,
+        "minLongitude": -76.5,
+        "maxLatitude": 2.8,
+        "maxLongitude": -66.8
+      },
+      "sizeBytes": 13110634,
+      "sha256": "97ce75b1cdaf5a72de725741f2687cf7317e69cc2cb2673651fef138a0a7fda6",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-amazonia-2026-11.zip"
+    },
+    {
+      "id": "osm-andina",
+      "kind": "MAP",
+      "name": "Colombia Andina",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": 0.4,
+        "minLongitude": -79.2,
+        "maxLatitude": 8.8,
+        "maxLongitude": -72.0
+      },
+      "sizeBytes": 22729778,
+      "sha256": "2eb759dda29b01bda0fef79fabae8f98b2cd7a38c927d8df7feb479dd03f2623",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-andina-2026-11.zip"
+    },
+    {
+      "id": "osm-caribe",
+      "kind": "MAP",
+      "name": "Colombia Caribe",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": 7.8,
+        "minLongitude": -77.6,
+        "maxLatitude": 12.6,
+        "maxLongitude": -70.8
+      },
+      "sizeBytes": 7582863,
+      "sha256": "a7f6e94ba8582229bd2d272ce48d916734736e4df604c54cf0874759cd3b65d4",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-caribe-2026-11.zip"
+    },
+    {
+      "id": "osm-orinoquia",
+      "kind": "MAP",
+      "name": "Colombia Orinoquía",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": 1.5,
+        "minLongitude": -72.5,
+        "maxLatitude": 7.2,
+        "maxLongitude": -66.8
+      },
+      "sizeBytes": 7266172,
+      "sha256": "b1fd38405db5ebca8727a4adf467b59db6c53f7a497beb328a2142cd01b262c5",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-orinoquia-2026-11.zip"
+    },
+    {
+      "id": "osm-pacifica",
+      "kind": "MAP",
+      "name": "Colombia Pacífica",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11",
+      "coverage": {
+        "minLatitude": 0.4,
+        "minLongitude": -79.6,
+        "maxLatitude": 8.6,
+        "maxLongitude": -76.0
+      },
+      "sizeBytes": 7528267,
+      "sha256": "7a3c7c23ed0398d68b40db576b6c834f27502f9fa67fc116f4cd59f8155b5934",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-pacifica-2026-11.zip"
+    },
+    {
       "id": "osm-streets-co",
       "kind": "STREET",
       "name": "Colombia streets",
@@ -54,24 +144,6 @@
       "sizeBytes": 78171582,
       "sha256": "0d14097d4be1d7063adc0ade30eca19ebdd9eb7c748754c340ff055826b3cac1",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-streets-co-2026-11.zip"
-    },
-    {
-      "id": "osm-tulua",
-      "kind": "MAP",
-      "name": "Tuluá basemap",
-      "source": "OpenStreetMap (Protomaps)",
-      "license": "ODbL 1.0",
-      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
-      "version": "2026-11",
-      "coverage": {
-        "minLatitude": 4.05,
-        "minLongitude": -76.25,
-        "maxLatitude": 4.15,
-        "maxLongitude": -76.15
-      },
-      "sizeBytes": 831790,
-      "sha256": "fe47d96a5c3d67f0fc27ad37c1d73015f5ab7a7ecb7185851ecb4e28207577fd",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-tulua-2026-11.zip"
     }
   ]
 }

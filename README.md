@@ -12,9 +12,16 @@ and map packs; the demo CSV remains as a build example.
 - `osm-streets-co-2026-11.zip` — named streets across Colombia, sampled every ~60 m, from
   **OpenStreetMap** (ODbL 1.0). The app uses it as a street-level fallback when no door number is
   mapped nearby.
-- `osm-tulua-2026-11.zip` — Tuluá basemap (z0–z14) as a PMTiles archive extracted from the Protomaps
-  OpenStreetMap build, **OpenStreetMap** (ODbL 1.0). It is the first regional basemap; the app paints
-  it offline with MapLibre.
+- `osm-caribe-2026-11.zip` — Colombia Caribe basemap (z0–z11), **OpenStreetMap** (ODbL 1.0), from a
+  Protomaps PMTiles extract.
+- `osm-andina-2026-11.zip` — Colombia Andina basemap (z0–z11), same source and license.
+- `osm-pacifica-2026-11.zip` — Colombia Pacífica basemap (z0–z11), same source and license.
+- `osm-orinoquia-2026-11.zip` — Colombia Orinoquía basemap (z0–z11), same source and license.
+- `osm-amazonia-2026-11.zip` — Colombia Amazonía basemap (z0–z11), same source and license.
+
+The five map packs cover the country by natural region; the app picks a downloaded region that
+contains the filtered captures, and the map dialog can switch to an online Protomaps source when the
+user explicitly allows it.
 
 Coverage is Colombia: latitude -4.3…13.6, longitude -82.0…-66.8. The address pack contains only
 addresses actually mapped in OSM; gaps are honest and the app reports the street instead of inventing
@@ -29,8 +36,8 @@ packs/<pack>.zip             # manifest.json + pack.sqlite (or pack.pmtiles for 
 ```
 
 The catalog lists every pack with its source, license, attribution, coverage, zip size and SHA-256.
-The app checks the zip's size and hash, then lets `GeoPackStore` validate the manifest and
-`pack.sqlite` again before installing.
+The app checks the zip's size and hash, then lets `GeoPackStore` validate the manifest and the data
+file (`pack.sqlite`, or `pack.pmtiles` for a map pack) again before installing.
 
 ```json
 {
@@ -116,13 +123,13 @@ build for the region; the CLI only downloads the needed ranges:
 
 ```powershell
 go install github.com/protomaps/go-pmtiles@latest
-go-pmtiles extract https://build.protomaps.com/20261127.pmtiles tulua.pmtiles `
-  --bbox=-76.25,4.05,-76.15,4.15 --maxzoom=14
+go-pmtiles extract https://build.protomaps.com/20261127.pmtiles andina.pmtiles `
+  --bbox=-79.2,0.4,-72.0,8.8 --maxzoom=11
 python tools\geo-pack\build_map_pack.py `
-  --pmtiles tulua.pmtiles --id osm-tulua --name "Tuluá basemap" `
+  --pmtiles andina.pmtiles --id osm-andina --name "Colombia Andina" `
   --source "OpenStreetMap (Protomaps)" --license "ODbL 1.0" `
   --attribution "© OpenStreetMap contributors (ODbL 1.0)" --version 2026-11 `
-  --coverage "4.05,-76.25,4.15,-76.15" `
+  --coverage "0.4,-79.2,8.8,-72.0" `
   --base-url "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs" --out packs
 ```
 
@@ -143,9 +150,10 @@ the release assets. GitHub Pages works too; the URLs must be absolute **https**.
 ## Connect the app
 
 The app's default catalog URL is
-`https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/catalog.json`. If your repository or
-domain differs, open **Offline data → Catalog URL → Change** in the app and paste the new URL. The
-app fetches the catalog only when the user asks for it; capture and review remain offline.
+`https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/catalog.json`. The store caches the
+last catalog, shows it on open and refreshes on pull-to-refresh; the map dialog can also switch to an
+explicitly enabled online Protomaps source. If your repository or domain differs, add the URL in the
+app's catalog settings.
 
 ## Large data
 
