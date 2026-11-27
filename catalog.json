@@ -92,6 +92,24 @@
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-caribe-2026-11b.zip"
     },
     {
+      "id": "osm-insular",
+      "kind": "MAP",
+      "name": "Colombia Insular",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-11b",
+      "coverage": {
+        "minLatitude": 3.9,
+        "minLongitude": -82.2,
+        "maxLatitude": 13.9,
+        "maxLongitude": -80.8
+      },
+      "sizeBytes": 3731457,
+      "sha256": "2930046ff1d38a93e15a5ac879f929a93b853673feb7b3374f79fe82726c3878",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-insular-2026-11b.zip"
+    },
+    {
       "id": "osm-orinoquia",
       "kind": "MAP",
       "name": "Colombia Orinoquía",
