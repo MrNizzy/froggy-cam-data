@@ -12,16 +12,18 @@ and map packs; the demo CSV remains as a build example.
 - `osm-streets-co-2026-11.zip` — named streets across Colombia, sampled every ~60 m, from
   **OpenStreetMap** (ODbL 1.0). The app uses it as a street-level fallback when no door number is
   mapped nearby.
-- `osm-caribe-2026-11.zip` — Colombia Caribe basemap (z0–z12), **OpenStreetMap** (ODbL 1.0), from a
+- `osm-caribe-2026-11b.zip` — Colombia Caribe basemap (z0–z12), **OpenStreetMap** (ODbL 1.0), from a
   Protomaps PMTiles extract.
-- `osm-andina-2026-11.zip` — Colombia Andina basemap (z0–z12), same source and license.
-- `osm-pacifica-2026-11.zip` — Colombia Pacífica basemap (z0–z12), same source and license.
-- `osm-orinoquia-2026-11.zip` — Colombia Orinoquía basemap (z0–z12), same source and license.
-- `osm-amazonia-2026-11.zip` — Colombia Amazonía basemap (z0–z12), same source and license.
+- `osm-andina-2026-11b.zip` — Colombia Andina basemap (z0–z12), same source and license.
+- `osm-pacifica-2026-11b.zip` — Colombia Pacífica basemap (z0–z12), same source and license.
+- `osm-orinoquia-2026-11b.zip` — Colombia Orinoquía basemap (z0–z12), same source and license.
+- `osm-amazonia-2026-11b.zip` — Colombia Amazonía basemap (z0–z12), same source and license.
+- `osm-insular-2026-11b.zip` — Colombia Insular basemap (z0–z12): San Andrés, Providencia and
+  Malpelo, same source and license.
 
-The five map packs cover the country by natural region; the app picks a downloaded region that
-contains the filtered captures, and the map dialog can switch to an online Protomaps source when the
-user explicitly allows it.
+The map packs cover the country by natural region plus the insular department; the app picks a
+downloaded region that contains the filtered captures, and the map dialog can switch to an online
+Protomaps source when the user explicitly allows it.
 
 Coverage is Colombia: latitude -4.3…13.6, longitude -82.0…-66.8. The address pack contains only
 addresses actually mapped in OSM; gaps are honest and the app reports the street instead of inventing
