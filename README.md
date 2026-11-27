@@ -12,12 +12,12 @@ and map packs; the demo CSV remains as a build example.
 - `osm-streets-co-2026-11.zip` — named streets across Colombia, sampled every ~60 m, from
   **OpenStreetMap** (ODbL 1.0). The app uses it as a street-level fallback when no door number is
   mapped nearby.
-- `osm-caribe-2026-11.zip` — Colombia Caribe basemap (z0–z11), **OpenStreetMap** (ODbL 1.0), from a
+- `osm-caribe-2026-11.zip` — Colombia Caribe basemap (z0–z12), **OpenStreetMap** (ODbL 1.0), from a
   Protomaps PMTiles extract.
-- `osm-andina-2026-11.zip` — Colombia Andina basemap (z0–z11), same source and license.
-- `osm-pacifica-2026-11.zip` — Colombia Pacífica basemap (z0–z11), same source and license.
-- `osm-orinoquia-2026-11.zip` — Colombia Orinoquía basemap (z0–z11), same source and license.
-- `osm-amazonia-2026-11.zip` — Colombia Amazonía basemap (z0–z11), same source and license.
+- `osm-andina-2026-11.zip` — Colombia Andina basemap (z0–z12), same source and license.
+- `osm-pacifica-2026-11.zip` — Colombia Pacífica basemap (z0–z12), same source and license.
+- `osm-orinoquia-2026-11.zip` — Colombia Orinoquía basemap (z0–z12), same source and license.
+- `osm-amazonia-2026-11.zip` — Colombia Amazonía basemap (z0–z12), same source and license.
 
 The five map packs cover the country by natural region; the app picks a downloaded region that
 contains the filtered captures, and the map dialog can switch to an online Protomaps source when the
@@ -124,7 +124,7 @@ build for the region; the CLI only downloads the needed ranges:
 ```powershell
 go install github.com/protomaps/go-pmtiles@latest
 go-pmtiles extract https://build.protomaps.com/20261127.pmtiles andina.pmtiles `
-  --bbox=-79.2,0.4,-72.0,8.8 --maxzoom=11
+  --bbox=-79.2,0.4,-72.0,8.8 --maxzoom=12
 python tools\geo-pack\build_map_pack.py `
   --pmtiles andina.pmtiles --id osm-andina --name "Colombia Andina" `
   --source "OpenStreetMap (Protomaps)" --license "ODbL 1.0" `
