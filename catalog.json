@@ -17,7 +17,8 @@
       },
       "sizeBytes": 1719996,
       "sha256": "29a400c3b59d17fe0c6521f59e6e5f80c2a1ab32c79a3128b0031dec334f2dbc",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/geonames-co-2026-11c.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/geonames-co-2026-11c.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-address-co",
@@ -35,7 +36,8 @@
       },
       "sizeBytes": 2477587,
       "sha256": "a6fae218da97943b7010938685d71f65e2288a74bf61baa6b1a0c17f8a68ba88",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-address-co-2026-11.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-address-co-2026-11.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-amazonia",
@@ -53,7 +55,8 @@
       },
       "sizeBytes": 23683541,
       "sha256": "c25d6966c18a1b61d11d97e3cd92b07663062340aa4b3714b44bcc068fd36a41",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-amazonia-2026-11b.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-amazonia-2026-11b.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-andina",
@@ -71,7 +74,8 @@
       },
       "sizeBytes": 55346239,
       "sha256": "938830b034391e55d156f094bbe8b9cfb12fa1b429900b01387660081704947b",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-andina-2026-11b.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-andina-2026-11b.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-asuncion",
@@ -89,7 +93,8 @@
       },
       "sizeBytes": 18119943,
       "sha256": "5a91205fe74d050abf472fae5d41b1519337f7c9ed21dc38873585bd7bc1cf5b",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-asuncion-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-asuncion-2026-12a.zip",
+      "country": "Paraguay"
     },
     {
       "id": "osm-buenos-aires",
@@ -107,7 +112,8 @@
       },
       "sizeBytes": 15236601,
       "sha256": "430bd2d5e1797f457ad714c17143a5401e1fdc48572257b78f6cc8557ecddd86",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-buenos-aires-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-buenos-aires-2026-12a.zip",
+      "country": "Argentina"
     },
     {
       "id": "osm-caracas",
@@ -125,7 +131,8 @@
       },
       "sizeBytes": 8820384,
       "sha256": "c34120e3ff5cf04314e839686316fdeaa31c7d771532bd0c8736f322b734387c",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-caracas-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-caracas-2026-12a.zip",
+      "country": "Venezuela"
     },
     {
       "id": "osm-caribe",
@@ -143,7 +150,8 @@
       },
       "sizeBytes": 18698630,
       "sha256": "d3dce81bb83cad8945c96e0fc91f8d6ecb85cf02564996495e366181969a587c",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-caribe-2026-11b.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-caribe-2026-11b.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-ciudad-de-guatemala",
@@ -161,7 +169,8 @@
       },
       "sizeBytes": 8535620,
       "sha256": "3473851f371f1373b6f70dcef1865ea92e6343d5f468b98421122075e05fd9c7",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-guatemala-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-guatemala-2026-12a.zip",
+      "country": "Guatemala"
     },
     {
       "id": "osm-ciudad-de-mexico",
@@ -179,7 +188,8 @@
       },
       "sizeBytes": 34649707,
       "sha256": "71070bdd5cf2ccd6271f6788206268513b86cb0bf270d78472d5f2e1387a0bf1",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-mexico-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-mexico-2026-12a.zip",
+      "country": "México"
     },
     {
       "id": "osm-ciudad-de-panama",
@@ -197,7 +207,8 @@
       },
       "sizeBytes": 5770593,
       "sha256": "79e47837d92408651f99bd6c9d16bfe6516a541bbe32754d650511cc594e84d7",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-panama-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-panama-2026-12a.zip",
+      "country": "Panamá"
     },
     {
       "id": "osm-guadalajara",
@@ -215,7 +226,8 @@
       },
       "sizeBytes": 12442434,
       "sha256": "e74b06303d656d481e0fe4117aaade6524e65ac3cec833c095b98464f6239b8a",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guadalajara-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guadalajara-2026-12a.zip",
+      "country": "México"
     },
     {
       "id": "osm-guayaquil",
@@ -233,7 +245,8 @@
       },
       "sizeBytes": 5460733,
       "sha256": "81212e5ca5592164d38c9873aaff7b4ce85095e6e3d413575e4bba272c6314d2",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guayaquil-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guayaquil-2026-12a.zip",
+      "country": "Ecuador"
     },
     {
       "id": "osm-insular",
@@ -251,7 +264,8 @@
       },
       "sizeBytes": 3731457,
       "sha256": "2930046ff1d38a93e15a5ac879f929a93b853673feb7b3374f79fe82726c3878",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-insular-2026-11b.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-insular-2026-11b.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-la-habana",
@@ -269,7 +283,8 @@
       },
       "sizeBytes": 9657913,
       "sha256": "aca175f480da4a1a09e5f6529d2e11db1a265743b2622f1955811f39a68282c5",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-la-habana-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-la-habana-2026-12a.zip",
+      "country": "Cuba"
     },
     {
       "id": "osm-la-paz",
@@ -287,7 +302,8 @@
       },
       "sizeBytes": 6894433,
       "sha256": "a8b9eaa104808ac25bbdbb0c42a147a6c41f758735ce3b31ec28072461dff5ac",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-la-paz-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-la-paz-2026-12a.zip",
+      "country": "Bolivia"
     },
     {
       "id": "osm-lima",
@@ -305,7 +321,8 @@
       },
       "sizeBytes": 17536956,
       "sha256": "12a8c80935410747a8a7217a2ea6f35f577d509ebf6ba2c142f5b7ba3393c746",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-lima-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-lima-2026-12a.zip",
+      "country": "Perú"
     },
     {
       "id": "osm-managua",
@@ -323,7 +340,8 @@
       },
       "sizeBytes": 4520239,
       "sha256": "ce6e5bb229d56e659f60a6d888442c71fc7ff100cfc138cb731dbf7e752325b1",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-managua-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-managua-2026-12a.zip",
+      "country": "Nicaragua"
     },
     {
       "id": "osm-monterrey",
@@ -341,7 +359,8 @@
       },
       "sizeBytes": 13019868,
       "sha256": "c42babbf3d4c424022284e504c2e366128dbb0cb9dec83a91db11ff56dfd1d20",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-monterrey-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-monterrey-2026-12a.zip",
+      "country": "México"
     },
     {
       "id": "osm-montevideo",
@@ -359,7 +378,8 @@
       },
       "sizeBytes": 7757683,
       "sha256": "7f6c68f6dc7cf23e6a843e652c6d6e32300a41929933fe659ee54563707e5eae",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-montevideo-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-montevideo-2026-12a.zip",
+      "country": "Uruguay"
     },
     {
       "id": "osm-orinoquia",
@@ -377,7 +397,8 @@
       },
       "sizeBytes": 13042304,
       "sha256": "7f323bf4ac0c034ffb9fac89d3eff575dc1a973095abde6f4f7e3d58066f4399",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-orinoquia-2026-11b.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-orinoquia-2026-11b.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-pacifica",
@@ -395,7 +416,8 @@
       },
       "sizeBytes": 16771186,
       "sha256": "15d326f045f983096d629b75bcfbb8c6e39ef13a68ad458d533e33acbb5946a7",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-pacifica-2026-11b.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-pacifica-2026-11b.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-quito",
@@ -413,7 +435,8 @@
       },
       "sizeBytes": 11193572,
       "sha256": "e040b1dafc8a5faf715fa39da5b07eaf40fcc1981f492c18665d2907797c94ef",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-quito-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-quito-2026-12a.zip",
+      "country": "Ecuador"
     },
     {
       "id": "osm-rio-de-janeiro",
@@ -431,7 +454,8 @@
       },
       "sizeBytes": 26551482,
       "sha256": "3acb4ee39c98201980a910b08ffbcb098c9f5da585d6dc30c2efea401ddef6b7",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-rio-de-janeiro-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-rio-de-janeiro-2026-12a.zip",
+      "country": "Brasil"
     },
     {
       "id": "osm-san-jose",
@@ -449,7 +473,8 @@
       },
       "sizeBytes": 9327090,
       "sha256": "c69fca0f4393df31c7a19ae3cd42f73bc3609874607d29bdc804eb410404bdb3",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-san-jose-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-san-jose-2026-12a.zip",
+      "country": "Costa Rica"
     },
     {
       "id": "osm-san-salvador",
@@ -467,7 +492,8 @@
       },
       "sizeBytes": 6269202,
       "sha256": "8c40a92323e080f381811b0adc73d0c9b13aca5015e807e3a0765477a9bf13e2",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-san-salvador-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-san-salvador-2026-12a.zip",
+      "country": "El Salvador"
     },
     {
       "id": "osm-santiago",
@@ -485,7 +511,8 @@
       },
       "sizeBytes": 24563930,
       "sha256": "7a6628e0b126a9274670edb08fe975abb21e0595ec7c6889b130d9758d7ff66a",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-santiago-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-santiago-2026-12a.zip",
+      "country": "Chile"
     },
     {
       "id": "osm-santo-domingo",
@@ -503,7 +530,8 @@
       },
       "sizeBytes": 6008760,
       "sha256": "7e58201b5ce0e1c723fa88584ca66d894a14c8044272d2716e499cfaa40c039a",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-santo-domingo-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-santo-domingo-2026-12a.zip",
+      "country": "República Dominicana"
     },
     {
       "id": "osm-sao-paulo",
@@ -521,7 +549,8 @@
       },
       "sizeBytes": 80890970,
       "sha256": "264b22daea60d0db9d836b59c40c494f24d53f36810a5c2036c6f84837f10b6e",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-sao-paulo-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-sao-paulo-2026-12a.zip",
+      "country": "Brasil"
     },
     {
       "id": "osm-streets-co",
@@ -539,7 +568,8 @@
       },
       "sizeBytes": 78171582,
       "sha256": "0d14097d4be1d7063adc0ade30eca19ebdd9eb7c748754c340ff055826b3cac1",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-streets-co-2026-11.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-streets-co-2026-11.zip",
+      "country": "Colombia"
     },
     {
       "id": "osm-tegucigalpa",
@@ -557,7 +587,8 @@
       },
       "sizeBytes": 5162048,
       "sha256": "9280d5b3581909b469e7cf704bf04662b8dd984f451157701d48eb1cf0fd65da",
-      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-tegucigalpa-2026-12a.zip"
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-tegucigalpa-2026-12a.zip",
+      "country": "Honduras"
     }
   ]
 }
