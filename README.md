@@ -171,3 +171,17 @@ credentials; never embed a GitHub token in the APK.
 - **OpenStreetMap**: ODbL; credit "© OpenStreetMap contributors"; share-alike applies to a derivative
   database. Review the distribution with a legal advisor.
 - The demo CSV is illustrative, not real evidence.
+
+## Current catalog
+
+- **Colombia**: Amazonía, Andina, Caribe, Insular, Orinoquía and Pacífica at street zoom, plus the
+  places and address packs.
+- **Main Latin American cities** at street zoom (version 2026-12a): Ciudad de México, Guadalajara,
+  Monterrey, Ciudad de Guatemala, San Salvador, Tegucigalpa, Managua, San José, Ciudad de Panamá,
+  La Habana, Santo Domingo, Caracas, Quito, Guayaquil, Lima, La Paz, Santiago, Buenos Aires,
+  Montevideo, Asunción, São Paulo and Río de Janeiro.
+
+City packs are built from the daily Protomaps build with pmtiles extract for the city bbox at zoom
+15, then packaged with uild_map_pack.py. Country-wide street basemaps are intentionally not
+published: at zoom 15 they would be gigabytes per country, and a lower max zoom would show blurry
+tiles when the map zooms in.
