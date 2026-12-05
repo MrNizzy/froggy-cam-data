@@ -181,9 +181,9 @@ credentials; never embed a GitHub token in the APK.
   San José, Ciudad de Panamá, La Habana, Santo Domingo, Caracas, Quito, Guayaquil, Lima, La Paz,
   Santiago, Buenos Aires, Córdoba, Rosario, Mendoza, Montevideo, Asunción, São Paulo, Río de Janeiro,
   Belo Horizonte, Brasília, Salvador, Recife and Porto Alegre.
-- **Country context (z10, version 2026-12a)**: one pack per country, named "(contexto)", plus five
-  Brazilian regions. They give a national overview outside the city packs; they are not street
-  detail. City packs at z15 override them where both cover a point.
+- **Country context (z10, version 2026-12a)**: one pack per country, tagged with a Contexto badge
+  in the app, plus five Brazilian regions. They give a national overview outside the city packs;
+  they are not street detail. City packs at z15 override them where both cover a point.
 
 City packs are built from the daily Protomaps build with `pmtiles extract` for the city bbox at zoom
 15, then packaged with `build_map_pack.py`. Country-wide *street* basemaps are not published: at zoom
