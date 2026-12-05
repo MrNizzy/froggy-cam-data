@@ -56,7 +56,8 @@
       "sizeBytes": 23683541,
       "sha256": "c25d6966c18a1b61d11d97e3cd92b07663062340aa4b3714b44bcc068fd36a41",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-amazonia-2026-11b.zip",
-      "country": "Colombia"
+      "country": "Colombia",
+      "maxZoom": 15
     },
     {
       "id": "osm-andina",
@@ -75,12 +76,13 @@
       "sizeBytes": 55346239,
       "sha256": "938830b034391e55d156f094bbe8b9cfb12fa1b429900b01387660081704947b",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-andina-2026-11b.zip",
-      "country": "Colombia"
+      "country": "Colombia",
+      "maxZoom": 15
     },
     {
       "id": "osm-argentina-contexto",
       "kind": "MAP",
-      "name": "Argentina (contexto)",
+      "name": "Argentina",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -94,7 +96,8 @@
       "sizeBytes": 62748757,
       "sha256": "ab8b7250fd2b9d9ad0cd6a9955a0b6b0f1e1be6caae083b4eb4dfdf8b97e09c5",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-argentina-contexto-2026-12a.zip",
-      "country": "Argentina"
+      "country": "Argentina",
+      "maxZoom": 10
     },
     {
       "id": "osm-asuncion",
@@ -113,7 +116,8 @@
       "sizeBytes": 18119943,
       "sha256": "5a91205fe74d050abf472fae5d41b1519337f7c9ed21dc38873585bd7bc1cf5b",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-asuncion-2026-12a.zip",
-      "country": "Paraguay"
+      "country": "Paraguay",
+      "maxZoom": 15
     },
     {
       "id": "osm-belo-horizonte",
@@ -132,12 +136,13 @@
       "sizeBytes": 9577630,
       "sha256": "788956c39b115a353f15c709757e3a539cf33c89f5da7144a57834645707bf6b",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-belo-horizonte-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 15
     },
     {
       "id": "osm-bolivia-contexto",
       "kind": "MAP",
-      "name": "Bolivia (contexto)",
+      "name": "Bolivia",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -151,12 +156,13 @@
       "sizeBytes": 15417377,
       "sha256": "0b38441da1738deaf7f1414034b7f325c9de5804ea4b1f6f0a4490b32e65ad59",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-bolivia-contexto-2026-12a.zip",
-      "country": "Bolivia"
+      "country": "Bolivia",
+      "maxZoom": 10
     },
     {
       "id": "osm-brasil-centro-oeste-contexto",
       "kind": "MAP",
-      "name": "Brasil Centro-Oeste (contexto)",
+      "name": "Brasil Centro-Oeste",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -170,12 +176,13 @@
       "sizeBytes": 40424792,
       "sha256": "f2a02b46dd4a203b3eba3cd7c33d12cfb718f4a2aa65be168e6e5c3def62c6b5",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-centro-oeste-contexto-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 10
     },
     {
       "id": "osm-brasil-nordeste-contexto",
       "kind": "MAP",
-      "name": "Brasil Nordeste (contexto)",
+      "name": "Brasil Nordeste",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -189,12 +196,13 @@
       "sizeBytes": 21006524,
       "sha256": "4acec736fd77f57b7afe74bb78711627d3b5a693e800fa487a5e7b2166f06d45",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-nordeste-contexto-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 10
     },
     {
       "id": "osm-brasil-norte-contexto",
       "kind": "MAP",
-      "name": "Brasil Norte (contexto)",
+      "name": "Brasil Norte",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -208,12 +216,13 @@
       "sizeBytes": 39443582,
       "sha256": "9d138444c8ad0e6d12ee09e77db9ddef41672d91369ed26d10ec788f19994f05",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-norte-contexto-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 10
     },
     {
       "id": "osm-brasil-sudeste-contexto",
       "kind": "MAP",
-      "name": "Brasil Sudeste (contexto)",
+      "name": "Brasil Sudeste",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -227,12 +236,13 @@
       "sizeBytes": 48340506,
       "sha256": "36858c5cb81365bb992c121a72c2fbdb2ee97212610910af7ae817c2445653ea",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-sudeste-contexto-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 10
     },
     {
       "id": "osm-brasil-sul-contexto",
       "kind": "MAP",
-      "name": "Brasil Sul (contexto)",
+      "name": "Brasil Sul",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -246,7 +256,8 @@
       "sizeBytes": 29179504,
       "sha256": "f9c53dee4759b37ad16a7589fef539bae407a663813b648321e0bdfc0ea65856",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-sul-contexto-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 10
     },
     {
       "id": "osm-brasilia",
@@ -265,7 +276,8 @@
       "sizeBytes": 28300969,
       "sha256": "de29559cd75815dec94214313aaf2660adc87f342cc00c7cff19fa9ae528fbd7",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasilia-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 15
     },
     {
       "id": "osm-buenos-aires",
@@ -284,7 +296,8 @@
       "sizeBytes": 15236601,
       "sha256": "430bd2d5e1797f457ad714c17143a5401e1fdc48572257b78f6cc8557ecddd86",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-buenos-aires-2026-12a.zip",
-      "country": "Argentina"
+      "country": "Argentina",
+      "maxZoom": 15
     },
     {
       "id": "osm-caracas",
@@ -303,7 +316,8 @@
       "sizeBytes": 8820384,
       "sha256": "c34120e3ff5cf04314e839686316fdeaa31c7d771532bd0c8736f322b734387c",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-caracas-2026-12a.zip",
-      "country": "Venezuela"
+      "country": "Venezuela",
+      "maxZoom": 15
     },
     {
       "id": "osm-caribe",
@@ -322,12 +336,13 @@
       "sizeBytes": 18698630,
       "sha256": "d3dce81bb83cad8945c96e0fc91f8d6ecb85cf02564996495e366181969a587c",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-caribe-2026-11b.zip",
-      "country": "Colombia"
+      "country": "Colombia",
+      "maxZoom": 15
     },
     {
       "id": "osm-chile-contexto",
       "kind": "MAP",
-      "name": "Chile (contexto)",
+      "name": "Chile",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -341,7 +356,8 @@
       "sizeBytes": 32616459,
       "sha256": "42e4f0d71aede9b8378179dd9594e9a749bb37ecdc40c098e98f660368902b88",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-chile-contexto-2026-12a.zip",
-      "country": "Chile"
+      "country": "Chile",
+      "maxZoom": 10
     },
     {
       "id": "osm-ciudad-de-guatemala",
@@ -360,7 +376,8 @@
       "sizeBytes": 8535620,
       "sha256": "3473851f371f1373b6f70dcef1865ea92e6343d5f468b98421122075e05fd9c7",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-guatemala-2026-12a.zip",
-      "country": "Guatemala"
+      "country": "Guatemala",
+      "maxZoom": 15
     },
     {
       "id": "osm-ciudad-de-mexico",
@@ -379,7 +396,8 @@
       "sizeBytes": 34649707,
       "sha256": "71070bdd5cf2ccd6271f6788206268513b86cb0bf270d78472d5f2e1387a0bf1",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-mexico-2026-12a.zip",
-      "country": "México"
+      "country": "México",
+      "maxZoom": 15
     },
     {
       "id": "osm-ciudad-de-panama",
@@ -398,7 +416,8 @@
       "sizeBytes": 5770593,
       "sha256": "79e47837d92408651f99bd6c9d16bfe6516a541bbe32754d650511cc594e84d7",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ciudad-de-panama-2026-12a.zip",
-      "country": "Panamá"
+      "country": "Panamá",
+      "maxZoom": 15
     },
     {
       "id": "osm-cordoba",
@@ -417,12 +436,13 @@
       "sizeBytes": 6182034,
       "sha256": "399272167d937b72fa90689cd8fc9765013c612fcbfcb48660d784f7ddc2f657",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-cordoba-2026-12a.zip",
-      "country": "Argentina"
+      "country": "Argentina",
+      "maxZoom": 15
     },
     {
       "id": "osm-costa-rica-contexto",
       "kind": "MAP",
-      "name": "Costa Rica (contexto)",
+      "name": "Costa Rica",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -436,12 +456,13 @@
       "sizeBytes": 4348996,
       "sha256": "fdf5695692ebcab3283214275109c308cdad7baec9791e7649f5c0ae9fa6bc45",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-costa-rica-contexto-2026-12a.zip",
-      "country": "Costa Rica"
+      "country": "Costa Rica",
+      "maxZoom": 10
     },
     {
       "id": "osm-cuba-contexto",
       "kind": "MAP",
-      "name": "Cuba (contexto)",
+      "name": "Cuba",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -455,12 +476,13 @@
       "sizeBytes": 6149047,
       "sha256": "d5f657673da700494d80df28cc0d2f6714ead06706478168bb76b117702e518f",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-cuba-contexto-2026-12a.zip",
-      "country": "Cuba"
+      "country": "Cuba",
+      "maxZoom": 10
     },
     {
       "id": "osm-dominicana-contexto",
       "kind": "MAP",
-      "name": "República Dominicana (contexto)",
+      "name": "República Dominicana",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -474,12 +496,13 @@
       "sizeBytes": 1758753,
       "sha256": "c4e13dceb45a3e052c64177287845f8a72df18e3b61901dca69ce667624ed6f6",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-dominicana-contexto-2026-12a.zip",
-      "country": "República Dominicana"
+      "country": "República Dominicana",
+      "maxZoom": 10
     },
     {
       "id": "osm-ecuador-contexto",
       "kind": "MAP",
-      "name": "Ecuador (contexto)",
+      "name": "Ecuador",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -493,12 +516,13 @@
       "sizeBytes": 7455858,
       "sha256": "8d59e33ddb76578560ae41e30ecbe62b70a7c1e6b9c1a2cf8e1a9daa0d0b3944",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ecuador-contexto-2026-12a.zip",
-      "country": "Ecuador"
+      "country": "Ecuador",
+      "maxZoom": 10
     },
     {
       "id": "osm-el-salvador-contexto",
       "kind": "MAP",
-      "name": "El Salvador (contexto)",
+      "name": "El Salvador",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -512,7 +536,8 @@
       "sizeBytes": 2369329,
       "sha256": "c9228c5a3dc768c5326c6dad37894974084438a6fea51b81d54584eba362d31d",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-el-salvador-contexto-2026-12a.zip",
-      "country": "El Salvador"
+      "country": "El Salvador",
+      "maxZoom": 10
     },
     {
       "id": "osm-guadalajara",
@@ -531,12 +556,13 @@
       "sizeBytes": 12442434,
       "sha256": "e74b06303d656d481e0fe4117aaade6524e65ac3cec833c095b98464f6239b8a",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guadalajara-2026-12a.zip",
-      "country": "México"
+      "country": "México",
+      "maxZoom": 15
     },
     {
       "id": "osm-guatemala-contexto",
       "kind": "MAP",
-      "name": "Guatemala (contexto)",
+      "name": "Guatemala",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -550,7 +576,8 @@
       "sizeBytes": 6463276,
       "sha256": "b892df23759fdeca8ea39d3463d22a62f4665829fef947930eaa873c61beb130",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guatemala-contexto-2026-12a.zip",
-      "country": "Guatemala"
+      "country": "Guatemala",
+      "maxZoom": 10
     },
     {
       "id": "osm-guayaquil",
@@ -569,12 +596,13 @@
       "sizeBytes": 5460733,
       "sha256": "81212e5ca5592164d38c9873aaff7b4ce85095e6e3d413575e4bba272c6314d2",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guayaquil-2026-12a.zip",
-      "country": "Ecuador"
+      "country": "Ecuador",
+      "maxZoom": 15
     },
     {
       "id": "osm-haiti-contexto",
       "kind": "MAP",
-      "name": "Haití (contexto)",
+      "name": "Haití",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -588,12 +616,13 @@
       "sizeBytes": 1469417,
       "sha256": "66162f404b6c5f57c4f0d458471fbbfccb4e09b3a10896dfd118336f4b12b99a",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-haiti-contexto-2026-12a.zip",
-      "country": "Haití"
+      "country": "Haití",
+      "maxZoom": 10
     },
     {
       "id": "osm-honduras-contexto",
       "kind": "MAP",
-      "name": "Honduras (contexto)",
+      "name": "Honduras",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -607,7 +636,8 @@
       "sizeBytes": 5200855,
       "sha256": "9ff1329b3c1f624e22142f4e69e678f625e6ae7b48207013b51daca9d5253ba8",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-honduras-contexto-2026-12a.zip",
-      "country": "Honduras"
+      "country": "Honduras",
+      "maxZoom": 10
     },
     {
       "id": "osm-insular",
@@ -626,7 +656,8 @@
       "sizeBytes": 3731457,
       "sha256": "2930046ff1d38a93e15a5ac879f929a93b853673feb7b3374f79fe82726c3878",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-insular-2026-11b.zip",
-      "country": "Colombia"
+      "country": "Colombia",
+      "maxZoom": 15
     },
     {
       "id": "osm-la-habana",
@@ -645,7 +676,8 @@
       "sizeBytes": 9657913,
       "sha256": "aca175f480da4a1a09e5f6529d2e11db1a265743b2622f1955811f39a68282c5",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-la-habana-2026-12a.zip",
-      "country": "Cuba"
+      "country": "Cuba",
+      "maxZoom": 15
     },
     {
       "id": "osm-la-paz",
@@ -664,7 +696,8 @@
       "sizeBytes": 6894433,
       "sha256": "a8b9eaa104808ac25bbdbb0c42a147a6c41f758735ce3b31ec28072461dff5ac",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-la-paz-2026-12a.zip",
-      "country": "Bolivia"
+      "country": "Bolivia",
+      "maxZoom": 15
     },
     {
       "id": "osm-lima",
@@ -683,7 +716,8 @@
       "sizeBytes": 17536956,
       "sha256": "12a8c80935410747a8a7217a2ea6f35f577d509ebf6ba2c142f5b7ba3393c746",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-lima-2026-12a.zip",
-      "country": "Perú"
+      "country": "Perú",
+      "maxZoom": 15
     },
     {
       "id": "osm-managua",
@@ -702,7 +736,8 @@
       "sizeBytes": 4520239,
       "sha256": "ce6e5bb229d56e659f60a6d888442c71fc7ff100cfc138cb731dbf7e752325b1",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-managua-2026-12a.zip",
-      "country": "Nicaragua"
+      "country": "Nicaragua",
+      "maxZoom": 15
     },
     {
       "id": "osm-mendoza",
@@ -721,7 +756,8 @@
       "sizeBytes": 3198581,
       "sha256": "e7860a34357f88983eadba5a579feeb072177a05d10742819e6226b6f852eb5e",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-mendoza-2026-12a.zip",
-      "country": "Argentina"
+      "country": "Argentina",
+      "maxZoom": 15
     },
     {
       "id": "osm-merida",
@@ -740,12 +776,13 @@
       "sizeBytes": 3399542,
       "sha256": "090216f64a7879ddaa8b6a463000262b1b1a5b397935e0d62fe35315fea39f0e",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-merida-2026-12a.zip",
-      "country": "México"
+      "country": "México",
+      "maxZoom": 15
     },
     {
       "id": "osm-mexico-contexto",
       "kind": "MAP",
-      "name": "México (contexto)",
+      "name": "México",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -759,7 +796,8 @@
       "sizeBytes": 50693034,
       "sha256": "9af2398a7f309abe7abc891988204e07f40b2ec41c884dcb42d35a30cd98ec1b",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-mexico-contexto-2026-12a.zip",
-      "country": "México"
+      "country": "México",
+      "maxZoom": 10
     },
     {
       "id": "osm-monterrey",
@@ -778,7 +816,8 @@
       "sizeBytes": 13019868,
       "sha256": "c42babbf3d4c424022284e504c2e366128dbb0cb9dec83a91db11ff56dfd1d20",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-monterrey-2026-12a.zip",
-      "country": "México"
+      "country": "México",
+      "maxZoom": 15
     },
     {
       "id": "osm-montevideo",
@@ -797,12 +836,13 @@
       "sizeBytes": 7757683,
       "sha256": "7f6c68f6dc7cf23e6a843e652c6d6e32300a41929933fe659ee54563707e5eae",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-montevideo-2026-12a.zip",
-      "country": "Uruguay"
+      "country": "Uruguay",
+      "maxZoom": 15
     },
     {
       "id": "osm-nicaragua-contexto",
       "kind": "MAP",
-      "name": "Nicaragua (contexto)",
+      "name": "Nicaragua",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -816,7 +856,8 @@
       "sizeBytes": 5044250,
       "sha256": "9f18533db4b2ca5c83d6159d7fed4122eb4c18816a3f325f39a933fcfe25c7c8",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-nicaragua-contexto-2026-12a.zip",
-      "country": "Nicaragua"
+      "country": "Nicaragua",
+      "maxZoom": 10
     },
     {
       "id": "osm-orinoquia",
@@ -835,7 +876,8 @@
       "sizeBytes": 13042304,
       "sha256": "7f323bf4ac0c034ffb9fac89d3eff575dc1a973095abde6f4f7e3d58066f4399",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-orinoquia-2026-11b.zip",
-      "country": "Colombia"
+      "country": "Colombia",
+      "maxZoom": 15
     },
     {
       "id": "osm-pacifica",
@@ -854,12 +896,13 @@
       "sizeBytes": 16771186,
       "sha256": "15d326f045f983096d629b75bcfbb8c6e39ef13a68ad458d533e33acbb5946a7",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-pacifica-2026-11b.zip",
-      "country": "Colombia"
+      "country": "Colombia",
+      "maxZoom": 15
     },
     {
       "id": "osm-panama-contexto",
       "kind": "MAP",
-      "name": "Panamá (contexto)",
+      "name": "Panamá",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -873,12 +916,13 @@
       "sizeBytes": 3773638,
       "sha256": "330dc88f4c5aac5e4ff8a1c243385680e16bdfe4510ed149b74000569625f1ca",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-panama-contexto-2026-12a.zip",
-      "country": "Panamá"
+      "country": "Panamá",
+      "maxZoom": 10
     },
     {
       "id": "osm-paraguay-contexto",
       "kind": "MAP",
-      "name": "Paraguay (contexto)",
+      "name": "Paraguay",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -892,12 +936,13 @@
       "sizeBytes": 10555288,
       "sha256": "f2de1aac1be499aaacff62d6e6c7a2f370ea7c96c959341a3c16f0e981e62153",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-paraguay-contexto-2026-12a.zip",
-      "country": "Paraguay"
+      "country": "Paraguay",
+      "maxZoom": 10
     },
     {
       "id": "osm-peru-contexto",
       "kind": "MAP",
-      "name": "Perú (contexto)",
+      "name": "Perú",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -911,7 +956,8 @@
       "sizeBytes": 23217001,
       "sha256": "087424850ced6e6a79da5789b1a270df2dc99b686334bfe1c7c22641755582fd",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-peru-contexto-2026-12a.zip",
-      "country": "Perú"
+      "country": "Perú",
+      "maxZoom": 10
     },
     {
       "id": "osm-porto-alegre",
@@ -930,7 +976,8 @@
       "sizeBytes": 18796621,
       "sha256": "fdea5c2f79e02fccce4d916f03ad92a238ec66e068c1fb26e81266f1c9df67bc",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-porto-alegre-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 15
     },
     {
       "id": "osm-puebla",
@@ -949,12 +996,13 @@
       "sizeBytes": 6527087,
       "sha256": "023212d14301663feaeac363fb483849c127d8561c02c34fdc52162dfb10335c",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-puebla-2026-12a.zip",
-      "country": "México"
+      "country": "México",
+      "maxZoom": 15
     },
     {
       "id": "osm-puerto-rico-contexto",
       "kind": "MAP",
-      "name": "Puerto Rico (contexto)",
+      "name": "Puerto Rico",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -968,7 +1016,8 @@
       "sizeBytes": 990035,
       "sha256": "084e72f8df382679d436776e44b92da2047bb07f67f8335828ee0486ac5302e7",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-puerto-rico-contexto-2026-12a.zip",
-      "country": "Puerto Rico"
+      "country": "Puerto Rico",
+      "maxZoom": 10
     },
     {
       "id": "osm-queretaro",
@@ -987,7 +1036,8 @@
       "sizeBytes": 5076218,
       "sha256": "6981e587b089a460e8330ead5f52df4017c550c92919b2fe8bc9b489cacfb07b",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-queretaro-2026-12a.zip",
-      "country": "México"
+      "country": "México",
+      "maxZoom": 15
     },
     {
       "id": "osm-quito",
@@ -1006,7 +1056,8 @@
       "sizeBytes": 11193572,
       "sha256": "e040b1dafc8a5faf715fa39da5b07eaf40fcc1981f492c18665d2907797c94ef",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-quito-2026-12a.zip",
-      "country": "Ecuador"
+      "country": "Ecuador",
+      "maxZoom": 15
     },
     {
       "id": "osm-recife",
@@ -1025,7 +1076,8 @@
       "sizeBytes": 13334626,
       "sha256": "2256e7c34d79c2fb2b740f5741282661aa90572a644765c9b578959217ea5c6e",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-recife-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 15
     },
     {
       "id": "osm-rio-de-janeiro",
@@ -1044,7 +1096,8 @@
       "sizeBytes": 26551482,
       "sha256": "3acb4ee39c98201980a910b08ffbcb098c9f5da585d6dc30c2efea401ddef6b7",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-rio-de-janeiro-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 15
     },
     {
       "id": "osm-rosario",
@@ -1063,7 +1116,8 @@
       "sizeBytes": 4422417,
       "sha256": "50ee81f7368e7fbd1821b5f419afdc495c0d1f18359b7b7da84c19d81d32f060",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-rosario-2026-12a.zip",
-      "country": "Argentina"
+      "country": "Argentina",
+      "maxZoom": 15
     },
     {
       "id": "osm-salvador",
@@ -1082,7 +1136,8 @@
       "sizeBytes": 8023053,
       "sha256": "3e36c3158d2267be3ee2f9ef2f4ebbb72f7f37985b65ae3407d726aaebf09aec",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-salvador-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 15
     },
     {
       "id": "osm-san-jose",
@@ -1101,7 +1156,8 @@
       "sizeBytes": 9327090,
       "sha256": "c69fca0f4393df31c7a19ae3cd42f73bc3609874607d29bdc804eb410404bdb3",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-san-jose-2026-12a.zip",
-      "country": "Costa Rica"
+      "country": "Costa Rica",
+      "maxZoom": 15
     },
     {
       "id": "osm-san-salvador",
@@ -1120,7 +1176,8 @@
       "sizeBytes": 6269202,
       "sha256": "8c40a92323e080f381811b0adc73d0c9b13aca5015e807e3a0765477a9bf13e2",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-san-salvador-2026-12a.zip",
-      "country": "El Salvador"
+      "country": "El Salvador",
+      "maxZoom": 15
     },
     {
       "id": "osm-santiago",
@@ -1139,7 +1196,8 @@
       "sizeBytes": 24563930,
       "sha256": "7a6628e0b126a9274670edb08fe975abb21e0595ec7c6889b130d9758d7ff66a",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-santiago-2026-12a.zip",
-      "country": "Chile"
+      "country": "Chile",
+      "maxZoom": 15
     },
     {
       "id": "osm-santo-domingo",
@@ -1158,7 +1216,8 @@
       "sizeBytes": 6008760,
       "sha256": "7e58201b5ce0e1c723fa88584ca66d894a14c8044272d2716e499cfaa40c039a",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-santo-domingo-2026-12a.zip",
-      "country": "República Dominicana"
+      "country": "República Dominicana",
+      "maxZoom": 15
     },
     {
       "id": "osm-sao-paulo",
@@ -1177,7 +1236,8 @@
       "sizeBytes": 80890970,
       "sha256": "264b22daea60d0db9d836b59c40c494f24d53f36810a5c2036c6f84837f10b6e",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-sao-paulo-2026-12a.zip",
-      "country": "Brasil"
+      "country": "Brasil",
+      "maxZoom": 15
     },
     {
       "id": "osm-streets-co",
@@ -1215,7 +1275,8 @@
       "sizeBytes": 5162048,
       "sha256": "9280d5b3581909b469e7cf704bf04662b8dd984f451157701d48eb1cf0fd65da",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-tegucigalpa-2026-12a.zip",
-      "country": "Honduras"
+      "country": "Honduras",
+      "maxZoom": 15
     },
     {
       "id": "osm-tijuana",
@@ -1234,12 +1295,13 @@
       "sizeBytes": 27607450,
       "sha256": "83caeebe218d06f15dcfef20cb4663599fb8c9cfec2c809f66ce5035364cd5ab",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-tijuana-2026-12a.zip",
-      "country": "México"
+      "country": "México",
+      "maxZoom": 15
     },
     {
       "id": "osm-uruguay-contexto",
       "kind": "MAP",
-      "name": "Uruguay (contexto)",
+      "name": "Uruguay",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -1253,12 +1315,13 @@
       "sizeBytes": 5592365,
       "sha256": "4d1d151b6424b39c59f3dae84574ded4268485bd08d4d6650f1f8480a32a84bd",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-uruguay-contexto-2026-12a.zip",
-      "country": "Uruguay"
+      "country": "Uruguay",
+      "maxZoom": 10
     },
     {
       "id": "osm-venezuela-contexto",
       "kind": "MAP",
-      "name": "Venezuela (contexto)",
+      "name": "Venezuela",
       "source": "OpenStreetMap (Protomaps)",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
@@ -1272,7 +1335,8 @@
       "sizeBytes": 16034145,
       "sha256": "146a3de5c789766574921b17ea6976395cc9c8d8993a0a5942815466dc7da18e",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-venezuela-contexto-2026-12a.zip",
-      "country": "Venezuela"
+      "country": "Venezuela",
+      "maxZoom": 10
     }
   ]
 }
