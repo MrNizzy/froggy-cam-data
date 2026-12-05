@@ -78,6 +78,25 @@
       "country": "Colombia"
     },
     {
+      "id": "osm-argentina-contexto",
+      "kind": "MAP",
+      "name": "Argentina (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -55.1,
+        "minLongitude": -73.6,
+        "maxLatitude": -21.8,
+        "maxLongitude": -53.6
+      },
+      "sizeBytes": 62748757,
+      "sha256": "ab8b7250fd2b9d9ad0cd6a9955a0b6b0f1e1be6caae083b4eb4dfdf8b97e09c5",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-argentina-contexto-2026-12a.zip",
+      "country": "Argentina"
+    },
+    {
       "id": "osm-asuncion",
       "kind": "MAP",
       "name": "Asunción",
@@ -95,6 +114,158 @@
       "sha256": "5a91205fe74d050abf472fae5d41b1519337f7c9ed21dc38873585bd7bc1cf5b",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-asuncion-2026-12a.zip",
       "country": "Paraguay"
+    },
+    {
+      "id": "osm-belo-horizonte",
+      "kind": "MAP",
+      "name": "Belo Horizonte",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -20.05,
+        "minLongitude": -44.1,
+        "maxLatitude": -19.8,
+        "maxLongitude": -43.8
+      },
+      "sizeBytes": 9577630,
+      "sha256": "788956c39b115a353f15c709757e3a539cf33c89f5da7144a57834645707bf6b",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-belo-horizonte-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
+      "id": "osm-bolivia-contexto",
+      "kind": "MAP",
+      "name": "Bolivia (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -22.9,
+        "minLongitude": -69.7,
+        "maxLatitude": -9.6,
+        "maxLongitude": -57.4
+      },
+      "sizeBytes": 15417377,
+      "sha256": "0b38441da1738deaf7f1414034b7f325c9de5804ea4b1f6f0a4490b32e65ad59",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-bolivia-contexto-2026-12a.zip",
+      "country": "Bolivia"
+    },
+    {
+      "id": "osm-brasil-centro-oeste-contexto",
+      "kind": "MAP",
+      "name": "Brasil Centro-Oeste (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -24.0,
+        "minLongitude": -61.0,
+        "maxLatitude": -7.0,
+        "maxLongitude": -45.0
+      },
+      "sizeBytes": 40424792,
+      "sha256": "f2a02b46dd4a203b3eba3cd7c33d12cfb718f4a2aa65be168e6e5c3def62c6b5",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-centro-oeste-contexto-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
+      "id": "osm-brasil-nordeste-contexto",
+      "kind": "MAP",
+      "name": "Brasil Nordeste (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -18.5,
+        "minLongitude": -48.0,
+        "maxLatitude": -1.0,
+        "maxLongitude": -34.0
+      },
+      "sizeBytes": 21006524,
+      "sha256": "4acec736fd77f57b7afe74bb78711627d3b5a693e800fa487a5e7b2166f06d45",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-nordeste-contexto-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
+      "id": "osm-brasil-norte-contexto",
+      "kind": "MAP",
+      "name": "Brasil Norte (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -13.0,
+        "minLongitude": -73.8,
+        "maxLatitude": 5.5,
+        "maxLongitude": -46.0
+      },
+      "sizeBytes": 39443582,
+      "sha256": "9d138444c8ad0e6d12ee09e77db9ddef41672d91369ed26d10ec788f19994f05",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-norte-contexto-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
+      "id": "osm-brasil-sudeste-contexto",
+      "kind": "MAP",
+      "name": "Brasil Sudeste (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -25.5,
+        "minLongitude": -53.0,
+        "maxLatitude": -14.0,
+        "maxLongitude": -39.0
+      },
+      "sizeBytes": 48340506,
+      "sha256": "36858c5cb81365bb992c121a72c2fbdb2ee97212610910af7ae817c2445653ea",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-sudeste-contexto-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
+      "id": "osm-brasil-sul-contexto",
+      "kind": "MAP",
+      "name": "Brasil Sul (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -34.0,
+        "minLongitude": -58.0,
+        "maxLatitude": -22.0,
+        "maxLongitude": -48.0
+      },
+      "sizeBytes": 29179504,
+      "sha256": "f9c53dee4759b37ad16a7589fef539bae407a663813b648321e0bdfc0ea65856",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasil-sul-contexto-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
+      "id": "osm-brasilia",
+      "kind": "MAP",
+      "name": "Brasília",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -16.0,
+        "minLongitude": -48.1,
+        "maxLatitude": -15.65,
+        "maxLongitude": -47.75
+      },
+      "sizeBytes": 28300969,
+      "sha256": "de29559cd75815dec94214313aaf2660adc87f342cc00c7cff19fa9ae528fbd7",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-brasilia-2026-12a.zip",
+      "country": "Brasil"
     },
     {
       "id": "osm-buenos-aires",
@@ -154,6 +325,25 @@
       "country": "Colombia"
     },
     {
+      "id": "osm-chile-contexto",
+      "kind": "MAP",
+      "name": "Chile (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -56.0,
+        "minLongitude": -75.7,
+        "maxLatitude": -17.5,
+        "maxLongitude": -66.9
+      },
+      "sizeBytes": 32616459,
+      "sha256": "42e4f0d71aede9b8378179dd9594e9a749bb37ecdc40c098e98f660368902b88",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-chile-contexto-2026-12a.zip",
+      "country": "Chile"
+    },
+    {
       "id": "osm-ciudad-de-guatemala",
       "kind": "MAP",
       "name": "Ciudad de Guatemala",
@@ -211,6 +401,120 @@
       "country": "Panamá"
     },
     {
+      "id": "osm-cordoba",
+      "kind": "MAP",
+      "name": "Córdoba",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -31.5,
+        "minLongitude": -64.3,
+        "maxLatitude": -31.3,
+        "maxLongitude": -64.05
+      },
+      "sizeBytes": 6182034,
+      "sha256": "399272167d937b72fa90689cd8fc9765013c612fcbfcb48660d784f7ddc2f657",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-cordoba-2026-12a.zip",
+      "country": "Argentina"
+    },
+    {
+      "id": "osm-costa-rica-contexto",
+      "kind": "MAP",
+      "name": "Costa Rica (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 8.0,
+        "minLongitude": -86.0,
+        "maxLatitude": 11.3,
+        "maxLongitude": -82.5
+      },
+      "sizeBytes": 4348996,
+      "sha256": "fdf5695692ebcab3283214275109c308cdad7baec9791e7649f5c0ae9fa6bc45",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-costa-rica-contexto-2026-12a.zip",
+      "country": "Costa Rica"
+    },
+    {
+      "id": "osm-cuba-contexto",
+      "kind": "MAP",
+      "name": "Cuba (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 19.8,
+        "minLongitude": -85.0,
+        "maxLatitude": 23.3,
+        "maxLongitude": -74.0
+      },
+      "sizeBytes": 6149047,
+      "sha256": "d5f657673da700494d80df28cc0d2f6714ead06706478168bb76b117702e518f",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-cuba-contexto-2026-12a.zip",
+      "country": "Cuba"
+    },
+    {
+      "id": "osm-dominicana-contexto",
+      "kind": "MAP",
+      "name": "República Dominicana (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 17.5,
+        "minLongitude": -72.1,
+        "maxLatitude": 20.0,
+        "maxLongitude": -68.3
+      },
+      "sizeBytes": 1758753,
+      "sha256": "c4e13dceb45a3e052c64177287845f8a72df18e3b61901dca69ce667624ed6f6",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-dominicana-contexto-2026-12a.zip",
+      "country": "República Dominicana"
+    },
+    {
+      "id": "osm-ecuador-contexto",
+      "kind": "MAP",
+      "name": "Ecuador (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -5.1,
+        "minLongitude": -81.1,
+        "maxLatitude": 1.5,
+        "maxLongitude": -75.2
+      },
+      "sizeBytes": 7455858,
+      "sha256": "8d59e33ddb76578560ae41e30ecbe62b70a7c1e6b9c1a2cf8e1a9daa0d0b3944",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-ecuador-contexto-2026-12a.zip",
+      "country": "Ecuador"
+    },
+    {
+      "id": "osm-el-salvador-contexto",
+      "kind": "MAP",
+      "name": "El Salvador (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 13.1,
+        "minLongitude": -90.2,
+        "maxLatitude": 14.5,
+        "maxLongitude": -87.7
+      },
+      "sizeBytes": 2369329,
+      "sha256": "c9228c5a3dc768c5326c6dad37894974084438a6fea51b81d54584eba362d31d",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-el-salvador-contexto-2026-12a.zip",
+      "country": "El Salvador"
+    },
+    {
       "id": "osm-guadalajara",
       "kind": "MAP",
       "name": "Guadalajara",
@@ -230,6 +534,25 @@
       "country": "México"
     },
     {
+      "id": "osm-guatemala-contexto",
+      "kind": "MAP",
+      "name": "Guatemala (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 13.7,
+        "minLongitude": -92.3,
+        "maxLatitude": 17.8,
+        "maxLongitude": -88.2
+      },
+      "sizeBytes": 6463276,
+      "sha256": "b892df23759fdeca8ea39d3463d22a62f4665829fef947930eaa873c61beb130",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guatemala-contexto-2026-12a.zip",
+      "country": "Guatemala"
+    },
+    {
       "id": "osm-guayaquil",
       "kind": "MAP",
       "name": "Guayaquil",
@@ -247,6 +570,44 @@
       "sha256": "81212e5ca5592164d38c9873aaff7b4ce85095e6e3d413575e4bba272c6314d2",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-guayaquil-2026-12a.zip",
       "country": "Ecuador"
+    },
+    {
+      "id": "osm-haiti-contexto",
+      "kind": "MAP",
+      "name": "Haití (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 18.0,
+        "minLongitude": -74.5,
+        "maxLatitude": 20.1,
+        "maxLongitude": -71.6
+      },
+      "sizeBytes": 1469417,
+      "sha256": "66162f404b6c5f57c4f0d458471fbbfccb4e09b3a10896dfd118336f4b12b99a",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-haiti-contexto-2026-12a.zip",
+      "country": "Haití"
+    },
+    {
+      "id": "osm-honduras-contexto",
+      "kind": "MAP",
+      "name": "Honduras (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 12.9,
+        "minLongitude": -89.4,
+        "maxLatitude": 16.6,
+        "maxLongitude": -83.1
+      },
+      "sizeBytes": 5200855,
+      "sha256": "9ff1329b3c1f624e22142f4e69e678f625e6ae7b48207013b51daca9d5253ba8",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-honduras-contexto-2026-12a.zip",
+      "country": "Honduras"
     },
     {
       "id": "osm-insular",
@@ -344,6 +705,63 @@
       "country": "Nicaragua"
     },
     {
+      "id": "osm-mendoza",
+      "kind": "MAP",
+      "name": "Mendoza",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -32.95,
+        "minLongitude": -68.95,
+        "maxLatitude": -32.8,
+        "maxLongitude": -68.75
+      },
+      "sizeBytes": 3198581,
+      "sha256": "e7860a34357f88983eadba5a579feeb072177a05d10742819e6226b6f852eb5e",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-mendoza-2026-12a.zip",
+      "country": "Argentina"
+    },
+    {
+      "id": "osm-merida",
+      "kind": "MAP",
+      "name": "Mérida",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 20.9,
+        "minLongitude": -89.7,
+        "maxLatitude": 21.05,
+        "maxLongitude": -89.55
+      },
+      "sizeBytes": 3399542,
+      "sha256": "090216f64a7879ddaa8b6a463000262b1b1a5b397935e0d62fe35315fea39f0e",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-merida-2026-12a.zip",
+      "country": "México"
+    },
+    {
+      "id": "osm-mexico-contexto",
+      "kind": "MAP",
+      "name": "México (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 14.5,
+        "minLongitude": -118.5,
+        "maxLatitude": 32.8,
+        "maxLongitude": -86.5
+      },
+      "sizeBytes": 50693034,
+      "sha256": "9af2398a7f309abe7abc891988204e07f40b2ec41c884dcb42d35a30cd98ec1b",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-mexico-contexto-2026-12a.zip",
+      "country": "México"
+    },
+    {
       "id": "osm-monterrey",
       "kind": "MAP",
       "name": "Monterrey",
@@ -380,6 +798,25 @@
       "sha256": "7f6c68f6dc7cf23e6a843e652c6d6e32300a41929933fe659ee54563707e5eae",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-montevideo-2026-12a.zip",
       "country": "Uruguay"
+    },
+    {
+      "id": "osm-nicaragua-contexto",
+      "kind": "MAP",
+      "name": "Nicaragua (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 10.7,
+        "minLongitude": -87.7,
+        "maxLatitude": 15.1,
+        "maxLongitude": -82.6
+      },
+      "sizeBytes": 5044250,
+      "sha256": "9f18533db4b2ca5c83d6159d7fed4122eb4c18816a3f325f39a933fcfe25c7c8",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-nicaragua-contexto-2026-12a.zip",
+      "country": "Nicaragua"
     },
     {
       "id": "osm-orinoquia",
@@ -420,6 +857,139 @@
       "country": "Colombia"
     },
     {
+      "id": "osm-panama-contexto",
+      "kind": "MAP",
+      "name": "Panamá (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 7.2,
+        "minLongitude": -83.1,
+        "maxLatitude": 9.7,
+        "maxLongitude": -77.1
+      },
+      "sizeBytes": 3773638,
+      "sha256": "330dc88f4c5aac5e4ff8a1c243385680e16bdfe4510ed149b74000569625f1ca",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-panama-contexto-2026-12a.zip",
+      "country": "Panamá"
+    },
+    {
+      "id": "osm-paraguay-contexto",
+      "kind": "MAP",
+      "name": "Paraguay (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -27.6,
+        "minLongitude": -62.7,
+        "maxLatitude": -19.2,
+        "maxLongitude": -54.2
+      },
+      "sizeBytes": 10555288,
+      "sha256": "f2de1aac1be499aaacff62d6e6c7a2f370ea7c96c959341a3c16f0e981e62153",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-paraguay-contexto-2026-12a.zip",
+      "country": "Paraguay"
+    },
+    {
+      "id": "osm-peru-contexto",
+      "kind": "MAP",
+      "name": "Perú (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -18.4,
+        "minLongitude": -81.4,
+        "maxLatitude": 0.1,
+        "maxLongitude": -68.6
+      },
+      "sizeBytes": 23217001,
+      "sha256": "087424850ced6e6a79da5789b1a270df2dc99b686334bfe1c7c22641755582fd",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-peru-contexto-2026-12a.zip",
+      "country": "Perú"
+    },
+    {
+      "id": "osm-porto-alegre",
+      "kind": "MAP",
+      "name": "Porto Alegre",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -30.15,
+        "minLongitude": -51.35,
+        "maxLatitude": -29.95,
+        "maxLongitude": -51.05
+      },
+      "sizeBytes": 18796621,
+      "sha256": "fdea5c2f79e02fccce4d916f03ad92a238ec66e068c1fb26e81266f1c9df67bc",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-porto-alegre-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
+      "id": "osm-puebla",
+      "kind": "MAP",
+      "name": "Puebla",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 18.95,
+        "minLongitude": -98.3,
+        "maxLatitude": 19.15,
+        "maxLongitude": -98.1
+      },
+      "sizeBytes": 6527087,
+      "sha256": "023212d14301663feaeac363fb483849c127d8561c02c34fdc52162dfb10335c",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-puebla-2026-12a.zip",
+      "country": "México"
+    },
+    {
+      "id": "osm-puerto-rico-contexto",
+      "kind": "MAP",
+      "name": "Puerto Rico (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 17.9,
+        "minLongitude": -67.4,
+        "maxLatitude": 18.6,
+        "maxLongitude": -65.2
+      },
+      "sizeBytes": 990035,
+      "sha256": "084e72f8df382679d436776e44b92da2047bb07f67f8335828ee0486ac5302e7",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-puerto-rico-contexto-2026-12a.zip",
+      "country": "Puerto Rico"
+    },
+    {
+      "id": "osm-queretaro",
+      "kind": "MAP",
+      "name": "Querétaro",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 20.5,
+        "minLongitude": -100.45,
+        "maxLatitude": 20.7,
+        "maxLongitude": -100.25
+      },
+      "sizeBytes": 5076218,
+      "sha256": "6981e587b089a460e8330ead5f52df4017c550c92919b2fe8bc9b489cacfb07b",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-queretaro-2026-12a.zip",
+      "country": "México"
+    },
+    {
       "id": "osm-quito",
       "kind": "MAP",
       "name": "Quito",
@@ -439,6 +1009,25 @@
       "country": "Ecuador"
     },
     {
+      "id": "osm-recife",
+      "kind": "MAP",
+      "name": "Recife",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -8.2,
+        "minLongitude": -35.05,
+        "maxLatitude": -7.95,
+        "maxLongitude": -34.8
+      },
+      "sizeBytes": 13334626,
+      "sha256": "2256e7c34d79c2fb2b740f5741282661aa90572a644765c9b578959217ea5c6e",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-recife-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
       "id": "osm-rio-de-janeiro",
       "kind": "MAP",
       "name": "Río de Janeiro",
@@ -455,6 +1044,44 @@
       "sizeBytes": 26551482,
       "sha256": "3acb4ee39c98201980a910b08ffbcb098c9f5da585d6dc30c2efea401ddef6b7",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-rio-de-janeiro-2026-12a.zip",
+      "country": "Brasil"
+    },
+    {
+      "id": "osm-rosario",
+      "kind": "MAP",
+      "name": "Rosario",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -33.0,
+        "minLongitude": -60.75,
+        "maxLatitude": -32.85,
+        "maxLongitude": -60.55
+      },
+      "sizeBytes": 4422417,
+      "sha256": "50ee81f7368e7fbd1821b5f419afdc495c0d1f18359b7b7da84c19d81d32f060",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-rosario-2026-12a.zip",
+      "country": "Argentina"
+    },
+    {
+      "id": "osm-salvador",
+      "kind": "MAP",
+      "name": "Salvador",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -13.1,
+        "minLongitude": -38.65,
+        "maxLatitude": -12.85,
+        "maxLongitude": -38.35
+      },
+      "sizeBytes": 8023053,
+      "sha256": "3e36c3158d2267be3ee2f9ef2f4ebbb72f7f37985b65ae3407d726aaebf09aec",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-salvador-2026-12a.zip",
       "country": "Brasil"
     },
     {
@@ -589,6 +1216,63 @@
       "sha256": "9280d5b3581909b469e7cf704bf04662b8dd984f451157701d48eb1cf0fd65da",
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-tegucigalpa-2026-12a.zip",
       "country": "Honduras"
+    },
+    {
+      "id": "osm-tijuana",
+      "kind": "MAP",
+      "name": "Tijuana",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 32.45,
+        "minLongitude": -117.15,
+        "maxLatitude": 32.6,
+        "maxLongitude": -116.85
+      },
+      "sizeBytes": 27607450,
+      "sha256": "83caeebe218d06f15dcfef20cb4663599fb8c9cfec2c809f66ce5035364cd5ab",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-tijuana-2026-12a.zip",
+      "country": "México"
+    },
+    {
+      "id": "osm-uruguay-contexto",
+      "kind": "MAP",
+      "name": "Uruguay (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": -35.0,
+        "minLongitude": -58.5,
+        "maxLatitude": -30.0,
+        "maxLongitude": -53.0
+      },
+      "sizeBytes": 5592365,
+      "sha256": "4d1d151b6424b39c59f3dae84574ded4268485bd08d4d6650f1f8480a32a84bd",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-uruguay-contexto-2026-12a.zip",
+      "country": "Uruguay"
+    },
+    {
+      "id": "osm-venezuela-contexto",
+      "kind": "MAP",
+      "name": "Venezuela (contexto)",
+      "source": "OpenStreetMap (Protomaps)",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
+      "version": "2026-12a",
+      "coverage": {
+        "minLatitude": 0.6,
+        "minLongitude": -73.4,
+        "maxLatitude": 12.3,
+        "maxLongitude": -59.8
+      },
+      "sizeBytes": 16034145,
+      "sha256": "146a3de5c789766574921b17ea6976395cc9c8d8993a0a5942815466dc7da18e",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/packs/osm-venezuela-contexto-2026-12a.zip",
+      "country": "Venezuela"
     }
   ]
 }

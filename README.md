@@ -176,12 +176,16 @@ credentials; never embed a GitHub token in the APK.
 
 - **Colombia**: Amazonía, Andina, Caribe, Insular, Orinoquía and Pacífica at street zoom, plus the
   places and address packs.
-- **Main Latin American cities** at street zoom (version 2026-12a): Ciudad de México, Guadalajara,
-  Monterrey, Ciudad de Guatemala, San Salvador, Tegucigalpa, Managua, San José, Ciudad de Panamá,
-  La Habana, Santo Domingo, Caracas, Quito, Guayaquil, Lima, La Paz, Santiago, Buenos Aires,
-  Montevideo, Asunción, São Paulo and Río de Janeiro.
+- **Cities at street zoom (z15, version 2026-12a)**: Ciudad de México, Guadalajara, Monterrey,
+  Tijuana, Puebla, Querétaro, Mérida, Ciudad de Guatemala, San Salvador, Tegucigalpa, Managua,
+  San José, Ciudad de Panamá, La Habana, Santo Domingo, Caracas, Quito, Guayaquil, Lima, La Paz,
+  Santiago, Buenos Aires, Córdoba, Rosario, Mendoza, Montevideo, Asunción, São Paulo, Río de Janeiro,
+  Belo Horizonte, Brasília, Salvador, Recife and Porto Alegre.
+- **Country context (z10, version 2026-12a)**: one pack per country, named "(contexto)", plus five
+  Brazilian regions. They give a national overview outside the city packs; they are not street
+  detail. City packs at z15 override them where both cover a point.
 
-City packs are built from the daily Protomaps build with pmtiles extract for the city bbox at zoom
-15, then packaged with uild_map_pack.py. Country-wide street basemaps are intentionally not
-published: at zoom 15 they would be gigabytes per country, and a lower max zoom would show blurry
-tiles when the map zooms in.
+City packs are built from the daily Protomaps build with `pmtiles extract` for the city bbox at zoom
+15, then packaged with `build_map_pack.py`. Country-wide *street* basemaps are not published: at zoom
+15 they would be gigabytes per country, and a lower max zoom would overzoom blurry at street zoom.
+The z10 tier is explicitly context, not navigation.
