@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-09",
+  "regions": [
+    {
+      "id": "W80_N5",
+      "name": "Antioquia, Córdoba y norte del Caribe",
+      "country": "Colombia",
+      "minLatitude": 5.0,
+      "minLongitude": -80.0,
+      "maxLatitude": 10.0,
+      "maxLongitude": -75.0,
+      "version": "2026-12-09",
+      "sizeBytes": 14706830,
+      "sha256": "328c614cbc4fc343d4a7fef364381d7854bab1e89e011df1b637368978b0badd",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/routing/W80_N5.rd5",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors"
+    }
+  ]
+}
