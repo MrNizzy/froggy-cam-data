@@ -16,6 +16,21 @@
       "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/routing/W80_N5.rd5",
       "license": "ODbL 1.0",
       "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "W80_N0",
+      "name": "Cali y centro del Valle del Cauca",
+      "country": "Colombia",
+      "minLatitude": 0.0,
+      "minLongitude": -80.0,
+      "maxLatitude": 5.0,
+      "maxLongitude": -75.0,
+      "version": "2026-12-09",
+      "sizeBytes": 18584575,
+      "sha256": "383239490173018047e9629bde53ae456ba3005fa3677b0c89ddff20cf289924",
+      "url": "https://raw.githubusercontent.com/MrNizzy/froggy-cam-data/main/routing/W80_N0.rd5",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors"
     }
   ]
 }
