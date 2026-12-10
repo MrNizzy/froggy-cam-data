@@ -189,3 +189,18 @@ City packs are built from the daily Protomaps build with `pmtiles extract` for t
 15, then packaged with `build_map_pack.py`. Country-wide *street* basemaps are not published: at zoom
 15 they would be gigabytes per country, and a lower max zoom would overzoom blurry at street zoom.
 The z10 tier is explicitly context, not navigation.
+
+## Routing data (Sprintaria)
+
+`routing.json` lists the offline routing tiles used by Sprintaria: 121 BRouter 1.7.10 segments of
+5°x5°, one per tile, with size and SHA-256 pinned. The tiles are published as assets of the
+`routing-2026-12-10` release instead of repository files, so cloning this repository stays small and
+the catalog can verify exact bytes.
+
+`countries` maps each country of the map catalog to the tiles that cover it. A tile can serve more
+than one country (Uruguay, El Salvador and Puerto Rico share with a neighbour), so the app shows one
+row per country but downloads each tile once.
+
+To publish a new build: mirror the needed tiles from brouter.de, compute their SHA-256, create a new
+release, and update `routing.json` with the new asset URLs and hashes. Data: OpenStreetMap
+contributors (ODbL 1.0); BRouter is MIT.
